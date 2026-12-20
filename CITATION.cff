@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "QR and NFC tag generator"
+authors:
+  - name: OmniTechs
+repository-code: "https://github.com/omnitechs/qr-nfc-stl"
+license: MIT
+type: software
