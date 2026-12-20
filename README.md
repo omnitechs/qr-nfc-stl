@@ -1,5 +1,7 @@
 # QR and NFC tag generator
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Generate a printable tag or plaque with a raised QR code and an enclosed pocket for an NFC sticker.
 
 ![Model preview: TAG   /   EXAMPLE.ORG, PLAQUE   /   EXAMPLE.ORG](preview.png)
